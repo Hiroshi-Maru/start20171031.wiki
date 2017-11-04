@@ -1,3 +1,6 @@
+# Restfull APIとは  
+RESTの原則に則って構築されたWebシステムのHTTPでの呼び出しインターフェースのこと。
+  
 # Restとは  
 REST(REpresentational State Transfer)はWebサービスの設計モデル。  
 RESTなWebサービスは、そのサービスのURIにHTTPメソッドでアクセスすることでデータの送受信を行う。  
