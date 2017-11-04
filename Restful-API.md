@@ -1,4 +1,4 @@
-# Restfull APIとは  
+# Restful APIとは  
 RESTの原則に則って構築されたWebシステムのHTTPでの呼び出しインターフェースのこと。
   
 # Restとは  
